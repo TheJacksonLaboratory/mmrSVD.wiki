@@ -57,7 +57,7 @@ Submit the script using the submission system `sbatch run.sh`
 
 1. Other than the reference FASTA, all other references (genes, exons, regulatory regions, previously-identified SVs) are bundled inside the relevant containers and so do not need to be manually downloaded. Each of these can be overridden with parameters if you would prefer to use your own annotations, see pipeline documentation for details.
 
-1. For all pipelines, running the flag `--help` (e.g, `~/nextflow <PATH>/<TO>/main.nf --workflow rna --help`) will print help documentation for that pipeline and quit.
+1. For all pipelines, running the flag `--help` (e.g, `~/nextflow <PATH>/<TO>/main.nf --workflow pacbio --help`) will print help documentation for that pipeline and quit.
 
 ## Quick Start for non-JAX users
 
@@ -119,4 +119,4 @@ nextflow main.nf \
 
 1. To run the above example, `nextflow` must be in your path. Otherwise, specify the absolute path of the executable
 
-1. For all pipelines, running the flag `--help` (e.g, `~/nextflow <PATH>/<TO>/main.nf --workflow rna --help`) will print help documentation for that pipeline and quit.
+1. For all pipelines, running the flag `--help` (e.g, `~/nextflow <PATH>/<TO>/main.nf --workflow pacbio --help`) will print help documentation for that pipeline and quit.
