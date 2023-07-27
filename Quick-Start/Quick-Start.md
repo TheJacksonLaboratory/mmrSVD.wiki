@@ -15,7 +15,7 @@ Below we present guides for getting started for two groups of users:
 Note: This instance is only to obtain the pipelines and launch Slurm pipeline jobs. It is not for running pipelines, therefore the request time reservation is only 1 hour.
 
 2)  Clone Repo (or Pull Updated Repo):   
-`git clone https://github.com/TheJacksonLaboratory/cs-nf-pipelines.git && cd cs-nf-pipelines`  
+`git clone https://github.com/TheJacksonLaboratory/mmrSVD.git`  
 
 3) Create a run script and start test run:  
 
