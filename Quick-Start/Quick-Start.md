@@ -112,7 +112,7 @@ nextflow main.nf \
   --sampleID <SAMPLE_ID>
 ```
 
-For **PacBio CLR** data aligned to **GRCm38** (full parameter options here [Oxford Nanopore data](ONT-Documentation/ONT-Documentation))
+For **Oxford Nanopore** data aligned to **GRCm38** (full parameter options here [Oxford Nanopore data](ONT-Documentation/ONT-Documentation))
 
 ```
 #!/bin/bash
